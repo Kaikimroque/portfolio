@@ -17,8 +17,8 @@ Portfólio escolar do curso técnico de Informática para Internet. Reúne ativi
 |---|---|---|
 | Capa do Meu Álbum | [Código](https://github.com/Kaikimroque/capa-do-meu-album) | [Página atual](https://kaikimroque.github.io/portfolio/02-capa-do-album/) |
 | Árvore das Profissões | [Repositório](https://github.com/Kaikimroque/arvore-profissoes) | [Página](https://kaikimroque.github.io/portfolio/04-arvore-profissoes/) |
-| Janela de Johari | [Arquivos do projeto](https://github.com/Kaikimroque/portfolio/tree/main/05-janela-johari) (repositório próprio pendente) | [Página](https://kaikimroque.github.io/portfolio/05-janela-johari/) |
-| Mundo SENAI 2026 | [Arquivos do projeto](https://github.com/Kaikimroque/portfolio/tree/main/mundo-senai) (repositório próprio pendente) | [Página](https://kaikimroque.github.io/portfolio/mundo-senai/) |
+| Janela de Johari | [Repositório](https://github.com/Kaikimroque/janela-johari) | [Página](https://kaikimroque.github.io/portfolio/05-janela-johari/) |
+| Mundo SENAI 2026 | [Repositório](https://github.com/Kaikimroque/mundo-senai) | [Página](https://kaikimroque.github.io/portfolio/mundo-senai/) |
 
 ## Como foi feito
 
